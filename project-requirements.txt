@@ -1,0 +1,29 @@
+Form a final project team of 1-3 people with whom to conduct a human-AI interaction 
+research project. The project could take many forms, for example prototyping a new 
+technique or system, conducting empirical research, or authoring a targeted literature 
+review. You are encouraged to build upon and extend existing research projects!
+
+For this initial proposal you must:
+
+- Form your team
+- Choose a project topic and scope of work
+- Prepare and present a (maximum 5 minute) presentation to the class
+- Your primary goals are to identify a well-scoped goal for the quarter and solicit 
+  initial feedback from your classmates.
+
+
+I recommend a simple 4-5 slide template:
+- Title slide (including team member names). You don't need to talk over this. 
+  (We can read.)
+- Background and motivation
+- Main idea / goal (1-2 slides)
+- Research plan for the quarter
+
+You should submit your presentation as a file (Keynote or PDF preferred) or as a 
+link to an online service (e.g., Google Slides, Figma).
+
+I should be able to run all the presentations from my laptop. (If we switch machines 
+it will take too long.) I do not use Powerpoint, so I recommend sending me a PDF if 
+you don't want your slides to potentially get mangled by Keynote!
+
+Final project report should be about 4 pages. 
